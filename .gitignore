@@ -1,27 +1,35 @@
-# Keil MDK-ARM build output
-ZCR_Sentry/MDK-ARM/ZCR_Sentry/
-ZCR_Sentry/MDK-ARM/DebugConfig/
-ZCR_Sentry/MDK-ARM/RTE/Device/
-ZCR_Sentry/MDK-ARM/*.lst
-ZCR_Sentry/MDK-ARM/*.crf
-ZCR_Sentry/MDK-ARM/*.dep
-ZCR_Sentry/MDK-ARM/*.map
-ZCR_Sentry/MDK-ARM/*.hex
-ZCR_Sentry/MDK-ARM/*.bin
-ZCR_Sentry/MDK-ARM/*.axf
-ZCR_Sentry/MDK-ARM/*.elf
+# ===== 文档目录：本地资料 =====
+/文档/
+.workbuddy/
 
-# Keil user-specific settings
-ZCR_Sentry/MDK-ARM/*.uvguix.*
-ZCR_Sentry/MDK-ARM/*.uvoptx
-ZCR_Sentry/MDK-ARM/.vscode/
+# ===== Keil MDK 构建产物（**/ 匹配任意层级）=====
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/*.uvoptx
+**/MDK-ARM/*.lst
+**/MDK-ARM/*.crf
+**/MDK-ARM/*.dep
+**/MDK-ARM/*.map
+**/MDK-ARM/*.hex
+**/MDK-ARM/*.bin
+**/MDK-ARM/*.axf
+**/MDK-ARM/*.elf
+**/MDK-ARM/*.sct
+**/MDK-ARM/*.lnp
+**/MDK-ARM/*.htm
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/RTE/
+**/MDK-ARM/*/
 
-# Build and tool logs
-build_check.log
-ZCR_Sentry/MDK-ARM/*.log
-ZCR_Sentry/MDK-ARM/build.log
-ZCR_Sentry/MDK-ARM/build_log.txt
-
-# General
+# ===== 通用临时文件与 IDE 配置 =====
+.vscode/
+.idea/
+*.bak
+*.orig
+*.rej
+*~
+*.tmp
+*.log
 .DS_Store
 Thumbs.db
